@@ -71,10 +71,10 @@
         symbols_layer {
             label = "SYMBOLS";
             bindings = <
-&kp TILDE  &kp EXCL   &kp AT     &kp HASH  &kp DLLR  &kp PRCNT    &kp LBKT  &kp N7  &kp N8  &kp N9  &kp RBKT  &kp EQUAL
-&kp GRAVE  &kp QMARK  &kp COLON  &kp DQT   &kp BSLH  &kp PIPE     &kp LBRC  &kp N4  &kp N5  &kp N6  &kp RBRC  &kp PLUS
-&kp CARET  &kp AMPS   &kp STAR   &kp LPAR  &kp RPAR  &kp UNDER    &kp N0    &kp N1  &kp N2  &kp N3  &kp LT    &kp GT
-                                 &trans    &to 0     &trans       &trans    &to 2   &trans
+&none  &kp LS(N1)  &kp LS(N2)  &kp LS(N3)  &kp LS(N4)  &kp LS(N5)    &kp EQUAL  &kp N7  &kp N8  &kp N9  &kp LS(BSLH)  &kp TILDE
+&none  &kp LS(N6)  &kp LS(N7)  &kp LS(N8)  &kp LS(N9)  &kp LS(N0)    &kp PLUS   &kp N4  &kp N5  &kp N6  &kp LS(FSLH)  &none
+&none  &none       &kp LBKT    &kp RBKT    &kp LPAR    &kp RPAR      &kp MINUS  &kp N1  &kp N2  &kp N3  &kp N0        &kp FSLH
+                                           &trans      &to 0         &trans     &trans  &to 2   &trans
             >;
         };
 
