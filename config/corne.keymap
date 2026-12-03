@@ -71,7 +71,7 @@
         symbols_layer {
             label = "SYMBOLS";
             bindings = <
-&none  &kp LS(N1)  &kp LS(N2)  &kp LS(N3)  &kp LS(N4)  &kp LS(N5)    &kp EQUAL  &kp N7  &kp N8  &kp N9  &kp LS(BSLH)  &kp TILDE
+&to 4  &kp LS(N1)  &kp LS(N2)  &kp LS(N3)  &kp LS(N4)  &kp LS(N5)    &kp EQUAL  &kp N7  &kp N8  &kp N9  &kp LS(BSLH)  &kp TILDE
 &none  &kp LS(N6)  &kp LS(N7)  &kp LS(N8)  &kp LS(N9)  &kp LS(N0)    &kp PLUS   &kp N4  &kp N5  &kp N6  &kp LS(FSLH)  &none
 &none  &none       &kp LBKT    &kp RBKT    &kp LPAR    &kp RPAR      &kp MINUS  &kp N1  &kp N2  &kp N3  &kp N0        &kp FSLH
                                            &trans      &to 0         &trans     &trans  &to 2   &trans
@@ -95,6 +95,28 @@
 &none           &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_SEL 4 &kp C_AC_BACK   &kp C_AC_HOME     &kp C_BRI_DN    &kp C_BRI_UP  &kp C_AL_LOCK &none
 &bt BT_CLR      &none        &none        &none        &none        &none        &kp F2          &kp F5            &kp F11         &kp F12       &none         &none
                                           &trans       &to 0        &trans       &trans          &to 2             &trans
+            >;
+        };
+        // Игровой режим (вход: SYMBOLS, левый верхний угол; выход: левый средний большой палец)
+        // Правая половина = левая половина QWERTY, зеркально по краям, но порядок Q W E / A S D / Z X C сохранён
+        game_layer {
+            label = "GAME";
+            bindings = <
+&kp LA(TAB)  &kp LG(TAB)  &kp LG(D)      &kp LG(LS(S))  &kp LC(LS(M))  &kp LC(LS(D))    &kp T  &kp R  &kp Q  &kp W  &kp E  &kp ESC
+&none        &kp LC(C)    &kp LC(V)      &kp LC(X)      &kp LC(Z)      &kp LC(A)        &kp G  &kp F  &kp A  &kp S  &kp D  &kp TAB
+&kp C_MUTE   &kp C_VOL_DN &kp C_VOL_UP   &kp C_PREVIOUS &kp C_PLAY_PAUSE &kp C_NEXT     &kp B  &kp V  &kp Z  &kp X  &kp C  &kp LSHFT
+                                         &trans         &to 0          &kp RET          &kp SPACE  &mo 5  &kp LCTRL
+            >;
+        };
+
+        // Цифры оружия: держать правый средний большой палец и нажимать Q W E R T (на правой половине)
+        game_num_layer {
+            label = "GAME_NUM";
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans    &kp N5  &kp N4  &kp N1  &kp N2  &kp N3  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+                        &trans  &trans  &trans    &trans  &trans  &trans
             >;
         };
     };
